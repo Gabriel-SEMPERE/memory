@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
